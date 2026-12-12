@@ -2,8 +2,11 @@
 /**
  * Italian cities
  * 
- * Data from: https://www.istat.it/storage/codici-unita-amministrative/Elenco-comuni-italiani.csv
- * Version: 2023-01-17 
+ * Data from: https://www.istat.it/storage/codici-unita-amministrative/Elenco-comuni-italiani.xlsx
+ * Version: 2026-02-21
+ * 
+ * Sardinian municipalities are grouped by the provinces in use until 2025
+ * (CA, NU, OR, SS, SU), which are the ones WooCommerce knows.
  * 
  * Info: https://www.istat.it/it/archivio/6789
  */
@@ -166,7 +169,7 @@ $cities['IT'] = array(
 		'Morbello',
 		'Mornese',
 		'Morsasco',
-		'Murisengo',
+		'Murisengo Monferrato',
 		'Novi Ligure',
 		'Occimiano',
 		'Odalengo Grande',
@@ -628,7 +631,7 @@ $cities['IT'] = array(
 		'Montaldo Scarampi',
 		'Montechiaro d\'Asti',
 		'Montegrosso d\'Asti',
-		'Montemagno',
+		'Montemagno Monferrato',
 		'Montiglio Monferrato',
 		'Moransengo-Tonengo',
 		'Nizza Monferrato',
@@ -1157,7 +1160,6 @@ $cities['IT'] = array(
 	),
 	'BL' => array(
 		'Agordo',
-		'Alano di Piave',
 		'Alleghe',
 		'Alpago',
 		'Arsiè',
@@ -1192,7 +1194,6 @@ $cities['IT'] = array(
 		'Perarolo di Cadore',
 		'Pieve di Cadore',
 		'Ponte nelle Alpi',
-		'Quero Vas',
 		'Rivamonte Agordino',
 		'Rocca Pietore',
 		'San Gregorio nelle Alpi',
@@ -1205,6 +1206,7 @@ $cities['IT'] = array(
 		'Sedico',
 		'Selva di Cadore',
 		'Seren del Grappa',
+		'Setteville',
 		'Sospirolo',
 		'Soverzene',
 		'Sovramonte',
@@ -1650,7 +1652,7 @@ $cities['IT'] = array(
 		'Meltina',
 		'Merano',
 		'Monguelfo-Tesido',
-		'Montagna',
+		'Montagna sulla strada del vino',
 		'Moso in Passiria',
 		'Nalles',
 		'Naturno',
@@ -2423,7 +2425,6 @@ $cities['IT'] = array(
 		'Pusiano',
 		'Rezzago',
 		'Rodero',
-		'Ronago',
 		'Rovellasca',
 		'Rovello Porro',
 		'Sala Comacina',
@@ -2442,7 +2443,7 @@ $cities['IT'] = array(
 		'Tremezzina',
 		'Trezzone',
 		'Turate',
-		'Uggiate-Trevano',
+		'Uggiate con Ronago',
 		'Val Rezzo',
 		'Valbrona',
 		'Valmorea',
@@ -4012,7 +4013,7 @@ $cities['IT'] = array(
 		'Torregrotta',
 		'Torrenova',
 		'Tortorici',
-		'Tripi',
+		'Tripi - Abakainon',
 		'Tusa',
 		'Ucria',
 		'Valdina',
@@ -4824,7 +4825,6 @@ $cities['IT'] = array(
 		'Campodoro',
 		'Camposampiero',
 		'Candiana',
-		'Carceri',
 		'Carmignano di Brenta',
 		'Cartura',
 		'Casale di Scodosia',
@@ -4882,6 +4882,7 @@ $cities['IT'] = array(
 		'Sant\'Angelo di Piove di Sacco',
 		'Sant\'Elena',
 		'Sant\'Urbano',
+		'Santa Caterina d\'Este',
 		'Santa Giustina in Colle',
 		'Saonara',
 		'Selvazzano Dentro',
@@ -4896,7 +4897,6 @@ $cities['IT'] = array(
 		'Urbana',
 		'Veggiano',
 		'Vescovana',
-		'Vighizzolo d\'Este',
 		'Vigodarzere',
 		'Vigonza',
 		'Villa del Conte',
@@ -4938,7 +4938,7 @@ $cities['IT'] = array(
 		'Pianella',
 		'Picciano',
 		'Pietranico',
-		'Popoli',
+		'Popoli Terme',
 		'Roccamorice',
 		'Rosciano',
 		'Salle',
@@ -5236,7 +5236,6 @@ $cities['IT'] = array(
 	),
 	'PV' => array(
 		'Alagna',
-		'Albaredo Arnaboldi',
 		'Albonese',
 		'Albuzzano',
 		'Arena Po',
@@ -5259,7 +5258,7 @@ $cities['IT'] = array(
 		'Bressana Bottarone',
 		'Broni',
 		'Calvignano',
-		'Campospinoso',
+		'Campospinoso Albaredo',
 		'Candia Lomellina',
 		'Canneto Pavese',
 		'Carbonara al Ticino',
@@ -5314,7 +5313,6 @@ $cities['IT'] = array(
 		'Langosco',
 		'Lardirago',
 		'Linarolo',
-		'Lirio',
 		'Lomello',
 		'Lungavilla',
 		'Magherno',
@@ -6176,9 +6174,6 @@ $cities['IT'] = array(
 		'Sovicille',
 		'Torrita di Siena',
 		'Trequanda',
-	),
-	'Sigla automobilistica' => array(
-		'Denominazione in italiano',
 	),
 	'SO' => array(
 		'Albaredo per San Marco',
@@ -7824,7 +7819,7 @@ $cities['IT'] = array(
 		'Carrè',
 		'Cartigliano',
 		'Cassola',
-		'Castegnero',
+		'Castegnero Nanto',
 		'Castelgomberto',
 		'Chiampo',
 		'Chiuppano',
@@ -7840,7 +7835,6 @@ $cities['IT'] = array(
 		'Foza',
 		'Gallio',
 		'Gambellara',
-		'Gambugliano',
 		'Grisignano di Zocco',
 		'Grumolo delle Abbadesse',
 		'Isola Vicentina',
@@ -7863,7 +7857,6 @@ $cities['IT'] = array(
 		'Monticello Conte Otto',
 		'Montorso Vicentino',
 		'Mussolente',
-		'Nanto',
 		'Nogarole Vicentino',
 		'Nove',
 		'Noventa Vicentina',
@@ -8093,7 +8086,7 @@ $cities['IT'] = array(
 		'Francavilla Angitola',
 		'Francica',
 		'Gerocarne',
-		'Ionadi',
+		'Jonadi',
 		'Joppolo',
 		'Limbadi',
 		'Maierato',
